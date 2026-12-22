@@ -80,7 +80,7 @@ These inputs control the bundled grcov, which is enabled by default.
 | excl_start | Exclude start pattern (`--excl-start` flag) | no | `^mod\s+tests?\s*\{$` |
 | branch | Include branch coverage (`--branch` flag) | no | `true` |
 | grcov_args | Additional arguments to pass to grcov | no | |
-| version | Version of the action binaries to use | no | `0.4.0` |
+| version | Version of the action binaries to use | no | `0.4.3` |
 | grcov_version | Version of grcov to use | no | `0.10.5` |
 
 ## Outputs
